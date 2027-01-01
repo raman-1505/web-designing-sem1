@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 16: Select, Textarea and Buttons</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      margin: 20px;
+    }
+    .field {
+      margin-bottom: 16px;
+    }
+    select {
+      min-width: 72px;
+      padding: 2px 4px;
+    }
+    textarea {
+      width: 380px;
+      height: 76px;
+      display: block;
+      margin-top: 2px;
+    }
+    .buttons button {
+      margin-right: 6px;
+      padding: 3px 8px;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <div class="field">
+      <label for="course">Course:</label>
+      <select id="course" name="course">
+        <option value="CSE">CSE</option>
+        <option value="ECE" selected>ECE</option>
+        <option value="ME">ME</option>
+      </select>
+    </div>
+
+    <div class="field">
+      <label for="feedback">Feedback:</label>
+      <textarea id="feedback" name="feedback" placeholder="Write here..."></textarea>
+    </div>
+
+    <div class="buttons">
+      <button type="submit">Submit</button>
+      <button type="reset">Reset</button>
+      <button type="button">Click Me</button>
+    </div>
+  </form>
+</body>
+</html>
