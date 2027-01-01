@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 17: Form Attributes and Validation</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      margin: 20px;
+    }
+    .field {
+      margin-bottom: 14px;
+    }
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    input[type="password"] {
+      width: 240px;
+      height: 22px;
+      box-sizing: border-box;
+    }
+    input[type="number"] {
+      width: 65px;
+      height: 22px;
+      box-sizing: border-box;
+    }
+    button {
+      padding: 3px 8px;
+    }
+  </style>
+</head>
+<body>
+  <form action="submit.php" method="post">
+    <div class="field">
+      <input type="text" name="fullname" placeholder="Full name" required>
+    </div>
+
+    <div class="field">
+      <input type="email" name="email" placeholder="you@college.edu" required>
+    </div>
+
+    <div class="field">
+      <input
+        type="tel"
+        name="mobile"
+        placeholder="10-digit mobile"
+        pattern="[0-9]{10}"
+        title="Enter exactly 10 digits"
+        required>
+    </div>
+
+    <div class="field">
+      <input
+        type="password"
+        name="password"
+        placeholder="Min 6 characters"
+        minlength="6"
+        required>
+    </div>
+
+    <div class="field">
+      <input
+        type="number"
+        name="age"
+        placeholder="Age (17-30)"
+        min="17"
+        max="30"
+        required>
+    </div>
+
+    <button type="submit">Register</button>
+  </form>
+</body>
+</html>
