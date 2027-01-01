@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 15: Form Input Elements</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      margin: 20px;
+    }
+    fieldset {
+      border: 1px solid #888;
+      padding: 10px 14px;
+    }
+    .field {
+      margin: 12px 0;
+    }
+    .wide-input {
+      width: 240px;
+      height: 20px;
+      box-sizing: border-box;
+    }
+    input[type="radio"],
+    input[type="checkbox"] {
+      margin: 0 2px 0 6px;
+      vertical-align: middle;
+    }
+  </style>
+</head>
+<body>
+  <form>
+    <fieldset>
+      <legend>Personal Details</legend>
+
+      <div class="field">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" class="wide-input">
+      </div>
+
+      <div class="field">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" class="wide-input">
+      </div>
+
+      <div class="field">
+        <label for="password">Password:</label>
+        <input type="password" id="password" name="password" class="wide-input">
+      </div>
+
+      <div class="field">
+        Gender:
+        <label><input type="radio" name="gender" value="male">Male</label>
+        <label><input type="radio" name="gender" value="female">Female</label>
+      </div>
+
+      <div class="field">
+        Hobbies:
+        <label><input type="checkbox" name="hobbies" value="reading">Reading</label>
+        <label><input type="checkbox" name="hobbies" value="coding">Coding</label>
+      </div>
+
+      <div class="field">
+        <label for="dob">DOB:</label>
+        <input type="date" id="dob" name="dob" class="wide-input">
+      </div>
+    </fieldset>
+  </form>
+</body>
+</html>
