@@ -1,6 +1,6 @@
 # Web Designing Workshop - Sem 1
 
-HTML & CSS assignments from Semester 1 Web Designing Workshop.
+HTML & CSS assignments and project from Semester 1 Web Designing Workshop.
 
 ## Assignments
 
@@ -24,6 +24,10 @@ HTML & CSS assignments from Semester 1 Web Designing Workshop.
 | 16 | Select, Textarea and Buttons | [assignment-16.html](Assignments/assignment-16.html) |
 | 17 | Form Attributes and Input Validation | [assignment-17.html](Assignments/assignment-17.html) |
 | 18 | Mini Project: Accessible Student Admission Page | [assignment-18.html](Assignments/assignment-18.html) |
+
+## Project
+
+- **[NovaCart - HTML & CSS E-Commerce Website](Project/)** ([`index.html`](Project/index.html) | [`README.md`](Project/README.md))
 
 ## How to Run
 Download or clone the repo and open any `.html` file in a browser (Chrome, Edge, or Firefox).
