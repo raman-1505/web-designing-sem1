@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 200" fill="none">
+  <defs>
+    <linearGradient id="hpCup" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#374151"/>
+      <stop offset="100%" stop-color="#111827"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="120" cy="180" rx="68" ry="10" fill="#d1d5db"/>
+  <path d="M60 112 C60 40 180 40 180 112" stroke="#1f2937" stroke-width="14" stroke-linecap="round"/>
+  <path d="M68 110 C68 50 172 50 172 110" stroke="#6b7280" stroke-width="4" stroke-linecap="round"/>
+  <path d="M90 42 C110 34 130 34 150 42" stroke="#f59e0b" stroke-width="5" stroke-linecap="round"/>
+  <rect x="44" y="102" width="32" height="62" rx="16" fill="url(#hpCup)" stroke="#f59e0b" stroke-width="3"/>
+  <rect x="70" y="108" width="12" height="50" rx="6" fill="#4b5563"/>
+  <rect x="164" y="102" width="32" height="62" rx="16" fill="url(#hpCup)" stroke="#f59e0b" stroke-width="3"/>
+  <rect x="158" y="108" width="12" height="50" rx="6" fill="#4b5563"/>
+  <circle cx="60" cy="133" r="6" fill="#374151"/>
+  <circle cx="180" cy="133" r="6" fill="#374151"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" fill="none">
+  <defs>
+    <linearGradient id="shoeBody" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#e11d48"/>
+    </linearGradient>
+    <linearGradient id="bagGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="210" cy="264" rx="165" ry="18" fill="rgba(0,0,0,0.24)"/>
+  <!-- Shopping Bag -->
+  <path d="M98 112 C98 70 154 70 154 112" stroke="#fef3c7" stroke-width="7" stroke-linecap="round"/>
+  <rect x="66" y="106" width="120" height="142" rx="10" fill="url(#bagGrad)"/>
+  <rect x="66" y="106" width="120" height="22" rx="6" fill="rgba(255,255,255,0.22)"/>
+  <text x="126" y="192" text-anchor="middle" fill="#78350f" font-family="Segoe UI, Arial" font-size="22" font-weight="800">50%</text>
+  <text x="126" y="212" text-anchor="middle" fill="#78350f" font-family="Segoe UI, Arial" font-size="11" font-weight="700">OFF</text>
+  <!-- Sneaker -->
+  <path d="M170 218 L188 158 C202 178 232 184 256 168 L286 196 C322 204 356 206 362 224 L362 238 L170 238 Z" fill="url(#shoeBody)"/>
+  <path d="M166 232 L366 232 C368 244 360 250 344 250 L182 250 C168 250 162 242 166 232 Z" fill="#ffffff"/>
+  <path d="M210 210 L264 202 L254 220 L204 220 Z" fill="#ffffff" opacity="0.9"/>
+  <path d="M242 182 L262 176 M252 192 L272 186 M264 202 L284 196" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <!-- Sparkles -->
+  <circle cx="315" cy="92" r="7" fill="#fde68a"/>
+  <circle cx="348" cy="122" r="4" fill="#fff"/>
+  <circle cx="242" cy="84" r="5" fill="#fbcfe8"/>
+</svg>

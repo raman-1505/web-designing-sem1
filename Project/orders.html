@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Orders - NovaCart</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header class="navbar">
+    <a href="index.html" class="logo">NovaCart<span>.in</span></a>
+
+    <form class="search-box" action="products.html" method="get">
+      <input type="text" name="q" placeholder="Search for products...">
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="nav-links">
+      <a href="signin.html">Sign In</a>
+      <a href="orders.html">Orders</a>
+      <a href="cart.html">Cart (3)</a>
+    </div>
+  </header>
+
+  <nav class="sub-nav">
+    <a href="index.html">Home</a>
+    <a href="products.html">All Products</a>
+    <a href="cart.html">My Cart</a>
+  </nav>
+
+  <main class="container">
+    <div id="confirmed" class="success-msg">
+      <strong>Order placed successfully!</strong> This is a demo order confirmation page.
+    </div>
+
+    <div class="box">
+      <h1 class="section-title">Your Orders</h1>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Order ID</th>
+              <th>Date</th>
+              <th>Item</th>
+              <th>Total</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>#NC1042</td>
+              <td>31 Dec 2026</td>
+              <td><a href="product-detail.html">Wireless Headphones + 2 items</a></td>
+              <td>₹4,397</td>
+              <td><span class="status-shipped">Shipped</span></td>
+            </tr>
+            <tr>
+              <td>#NC1018</td>
+              <td>12 Dec 2026</td>
+              <td><a href="product-detail.html">Mechanical Keyboard</a></td>
+              <td>₹3,299</td>
+              <td><span class="status-delivered">Delivered</span></td>
+            </tr>
+            <tr>
+              <td>#NC0995</td>
+              <td>28 Nov 2026</td>
+              <td><a href="product-detail.html">HTML &amp; CSS Handbook</a></td>
+              <td>₹599</td>
+              <td><span class="status-delivered">Delivered</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p style="margin-top: 16px;">
+        <a href="products.html" class="btn">Continue Shopping</a>
+      </p>
+    </div>
+  </main>
+
+  <div class="footer-bottom" style="margin-top: 40px;">
+    &copy; 2026 NovaCart | HTML &amp; CSS Web Designing Workshop Project
+  </div>
+
+</body>
+</html>

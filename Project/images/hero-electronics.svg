@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" fill="none">
+  <defs>
+    <linearGradient id="screenGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#6366f1"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e5e7eb"/>
+      <stop offset="100%" stop-color="#9ca3af"/>
+    </linearGradient>
+  </defs>
+  <ellipse cx="210" cy="264" rx="165" ry="18" fill="rgba(0,0,0,0.28)"/>
+  <!-- Laptop -->
+  <rect x="65" y="65" width="230" height="148" rx="10" fill="#1f2937" stroke="#4b5563" stroke-width="3"/>
+  <rect x="76" y="76" width="208" height="126" rx="4" fill="url(#screenGrad)"/>
+  <circle cx="180" cy="139" r="34" fill="rgba(255,255,255,0.18)"/>
+  <path d="M148 156 L176 122 L202 146 L220 128 L244 156 Z" fill="rgba(255,255,255,0.45)"/>
+  <path d="M35 213 L325 213 L306 232 L54 232 Z" fill="url(#metal)"/>
+  <rect x="148" y="213" width="64" height="6" rx="3" fill="#6b7280"/>
+  <!-- Headphones -->
+  <path d="M292 142 C292 92 372 92 372 142" stroke="#f59e0b" stroke-width="11" stroke-linecap="round"/>
+  <path d="M298 142 C298 100 366 100 366 142" stroke="#1f2937" stroke-width="5" stroke-linecap="round"/>
+  <rect x="278" y="138" width="24" height="52" rx="12" fill="#111827" stroke="#f59e0b" stroke-width="3"/>
+  <rect x="362" y="138" width="24" height="52" rx="12" fill="#111827" stroke="#f59e0b" stroke-width="3"/>
+  <!-- Phone -->
+  <rect x="22" y="130" width="66" height="122" rx="12" fill="#111827" stroke="#64748b" stroke-width="3"/>
+  <rect x="28" y="140" width="54" height="100" rx="6" fill="url(#screenGrad)"/>
+  <rect x="44" y="135" width="22" height="3" rx="1.5" fill="#475569"/>
+  <circle cx="55" cy="190" r="14" fill="rgba(255,255,255,0.25)"/>
+  <!-- Watch -->
+  <rect x="316" y="196" width="28" height="68" rx="6" fill="#334155"/>
+  <rect x="307" y="206" width="46" height="48" rx="12" fill="#0f172a" stroke="#fbbf24" stroke-width="3"/>
+  <text x="330" y="234" text-anchor="middle" fill="#fff" font-family="Segoe UI, Arial" font-size="11" font-weight="700">10:09</text>
+</svg>

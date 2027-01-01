@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NovaCart - Online Shopping Site</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <!-- Top Navigation Bar -->
+  <header class="navbar">
+    <a href="index.html" class="logo">NovaCart<span>.in</span></a>
+
+    <form class="search-box" action="products.html" method="get">
+      <input type="text" name="q" placeholder="Search for products, brands and more">
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="nav-links">
+      <a href="signin.html">Sign In</a>
+      <a href="orders.html">Orders</a>
+      <a href="cart.html">Cart (3)</a>
+    </div>
+  </header>
+
+  <!-- Category Bar -->
+  <nav class="sub-nav">
+    <a href="index.html">Home</a>
+    <a href="products.html">All Products</a>
+    <a href="products.html#electronics">Electronics</a>
+    <a href="products.html#fashion">Fashion</a>
+    <a href="products.html#home">Home &amp; Kitchen</a>
+    <a href="products.html#books">Books</a>
+    <a href="cart.html">My Cart</a>
+  </nav>
+
+  <!-- Hero Banner -->
+  <section class="banner">
+    <h1>Welcome to NovaCart</h1>
+    <p>Great deals on Electronics, Fashion, Books, and Home Essentials. Free delivery on orders above ₹499!</p>
+    <a href="products.html" class="btn">Shop Now</a>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container">
+
+    <!-- Shop by Category -->
+    <h2 class="section-title">Shop by Category</h2>
+    <div class="card-row">
+      <div class="card">
+        <h3>Electronics</h3>
+        <div class="card-img">🎧</div>
+        <p>Headphones, laptops, phones and smartwatches.</p>
+        <a href="products.html#electronics">See more</a>
+      </div>
+
+      <div class="card">
+        <h3>Fashion &amp; Bags</h3>
+        <div class="card-img">👟</div>
+        <p>Running shoes, college backpacks and daily wear.</p>
+        <a href="products.html#fashion">See more</a>
+      </div>
+
+      <div class="card">
+        <h3>Home &amp; Kitchen</h3>
+        <div class="card-img">☕</div>
+        <p>Study desk lamps, coffee makers and essentials.</p>
+        <a href="products.html#home">See more</a>
+      </div>
+
+      <div class="card">
+        <h3>Books &amp; Study</h3>
+        <div class="card-img">📚</div>
+        <p>Web design guides, coding books and notebooks.</p>
+        <a href="products.html#books">See more</a>
+      </div>
+    </div>
+
+    <!-- Today's Deals -->
+    <h2 class="section-title">Today's Best Deals</h2>
+    <div class="card-row">
+      <div class="card">
+        <div class="card-img">🎧</div>
+        <h3>Wireless Headphones</h3>
+        <p>Noise cancelling over-ear headphones with 40H battery.</p>
+        <div class="rating">★★★★☆ <span>(1,240)</span></div>
+        <div>
+          <span class="price">₹2,499</span>
+          <span class="old-price">₹4,499</span>
+          <span class="discount">45% off</span>
+        </div>
+        <div class="card-buttons">
+          <a href="product-detail.html" class="btn btn-light">View</a>
+          <a href="cart.html" class="btn">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">⌚</div>
+        <h3>Smartwatch Pro</h3>
+        <p>AMOLED display with heart rate &amp; calling feature.</p>
+        <div class="rating">★★★★☆ <span>(890)</span></div>
+        <div>
+          <span class="price">₹1,899</span>
+          <span class="old-price">₹3,999</span>
+          <span class="discount">52% off</span>
+        </div>
+        <div class="card-buttons">
+          <a href="product-detail.html" class="btn btn-light">View</a>
+          <a href="cart.html" class="btn">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">💻</div>
+        <h3>Student Laptop 14&quot;</h3>
+        <p>Core i5, 16GB RAM, 512GB SSD for coding &amp; classes.</p>
+        <div class="rating">★★★★★ <span>(640)</span></div>
+        <div>
+          <span class="price">₹54,990</span>
+          <span class="old-price">₹69,990</span>
+          <span class="discount">21% off</span>
+        </div>
+        <div class="card-buttons">
+          <a href="product-detail.html" class="btn btn-light">View</a>
+          <a href="cart.html" class="btn">Add to Cart</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">🎒</div>
+        <h3>College Backpack</h3>
+        <p>Water-resistant 30L bag fits 15.6 inch laptops.</p>
+        <div class="rating">★★★★★ <span>(1,120)</span></div>
+        <div>
+          <span class="price">₹1,299</span>
+          <span class="old-price">₹1,999</span>
+          <span class="discount">35% off</span>
+        </div>
+        <div class="card-buttons">
+          <a href="product-detail.html" class="btn btn-light">View</a>
+          <a href="cart.html" class="btn">Add to Cart</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Sign In Banner -->
+    <div class="box" style="text-align: center;">
+      <p style="margin-bottom: 10px;">Sign in to track your orders and see personalized deals.</p>
+      <a href="signin.html" class="btn">Sign In</a>
+      <p style="margin-top: 8px; font-size: 13px;">New customer? <a href="signup.html">Create an account</a></p>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <a href="#top" class="back-to-top">Back to top</a>
+  <footer class="footer">
+    <div class="footer-cols">
+      <div class="footer-col">
+        <h4>Get to Know Us</h4>
+        <a href="index.html">About Us</a>
+        <a href="products.html">All Products</a>
+        <a href="products.html">Today's Deals</a>
+      </div>
+      <div class="footer-col">
+        <h4>Categories</h4>
+        <a href="products.html#electronics">Electronics</a>
+        <a href="products.html#fashion">Fashion</a>
+        <a href="products.html#home">Home &amp; Kitchen</a>
+        <a href="products.html#books">Books</a>
+      </div>
+      <div class="footer-col">
+        <h4>Your Account</h4>
+        <a href="signin.html">Sign In</a>
+        <a href="signup.html">Create Account</a>
+        <a href="orders.html">Your Orders</a>
+        <a href="cart.html">Shopping Cart</a>
+      </div>
+      <div class="footer-col">
+        <h4>Help</h4>
+        <a href="checkout.html">Shipping Info</a>
+        <a href="orders.html">Returns</a>
+        <a href="index.html">Contact Us</a>
+      </div>
+    </div>
+  </footer>
+  <div class="footer-bottom">
+    &copy; 2026 NovaCart | HTML &amp; CSS Web Designing Workshop Project
+  </div>
+
+</body>
+</html>

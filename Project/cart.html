@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart - NovaCart</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body id="top">
+
+  <header class="navbar">
+    <a href="index.html" class="logo">NovaCart<span>.in</span></a>
+
+    <form class="search-box" action="products.html" method="get">
+      <input type="text" name="q" placeholder="Search for products...">
+      <button type="submit">Search</button>
+    </form>
+
+    <div class="nav-links">
+      <a href="signin.html">Sign In</a>
+      <a href="orders.html">Orders</a>
+      <a href="cart.html">Cart (3)</a>
+    </div>
+  </header>
+
+  <nav class="sub-nav">
+    <a href="index.html">Home</a>
+    <a href="products.html">All Products</a>
+    <a href="orders.html">Orders</a>
+  </nav>
+
+  <main class="container">
+    <div class="box">
+      <h1 class="section-title">Your Shopping Cart</h1>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Product</th>
+              <th>Price</th>
+              <th>Quantity</th>
+              <th>Total</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><a href="product-detail.html">Wireless Headphones</a></td>
+              <td>₹2,499</td>
+              <td>1</td>
+              <td>₹2,499</td>
+            </tr>
+            <tr>
+              <td><a href="product-detail.html">College Backpack (30L)</a></td>
+              <td>₹1,299</td>
+              <td>1</td>
+              <td>₹1,299</td>
+            </tr>
+            <tr>
+              <td><a href="product-detail.html">HTML &amp; CSS Handbook</a></td>
+              <td>₹599</td>
+              <td>1</td>
+              <td>₹599</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="total-box">
+        <p>Delivery Charges: <strong style="color: #007600;">FREE</strong></p>
+        <p>Subtotal (3 items): <strong>₹4,397</strong></p>
+        <a href="products.html" class="btn btn-light">Continue Shopping</a>
+        <a href="checkout.html" class="btn">Proceed to Checkout</a>
+      </div>
+    </div>
+  </main>
+
+  <div class="footer-bottom" style="margin-top: 40px;">
+    &copy; 2026 NovaCart | HTML &amp; CSS Web Designing Workshop Project
+  </div>
+
+</body>
+</html>
