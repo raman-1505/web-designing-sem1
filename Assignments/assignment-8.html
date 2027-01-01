@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Assignment 8: Hyperlinks and Images</title>
+  <style>
+    body {
+      font-family: "Times New Roman", Times, serif;
+      margin: 20px;
+    }
+    .logo-link img {
+      display: inline-block;
+      border: 1px solid #ccc;
+      vertical-align: top;
+    }
+    #bottom {
+      margin-top: 240px;
+    }
+  </style>
+</head>
+<body>
+  <p id="top">Links demo</p>
+
+  <a href="https://example.com" target="_blank" rel="noopener noreferrer" title="Open external site">External link</a><br>
+  <a href="#bottom">Jump to bottom</a><br>
+  <a href="mailto:info@college.edu">Email us</a><br>
+  <a href="https://example.com" class="logo-link" title="College Logo">
+    <img src="logo.png" alt="Logo" width="120" height="50">
+  </a>
+
+  <p id="bottom">Bottom. <a href="#top">Back to top</a></p>
+</body>
+</html>
